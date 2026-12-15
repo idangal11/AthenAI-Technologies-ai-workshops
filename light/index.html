@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>סדנאות והרצאות בינה מלאכותית לבתי ספר | AthenaAI</title>
+<meta name="description" content="סדנאות והרצאות בינה מלאכותית לתלמידים, למורים ולהורים. חוויה מעשית ומרתקת שמלמדת להבין AI, ליצור איתו ולהשתמש בו באחריות. בהנחיית מומחי AI מאוניברסיטת בן-גוריון.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta property="og:title" content="סדנאות בינה מלאכותית לבתי ספר | AthenaAI">
+<meta property="og:description" content="סדנאות AI מעשיות לתלמידים מכיתה ד׳ ועד י״ב, להשתלמויות מורים ולהורים.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;700;900&family=Heebo:wght@400;500;600;700&family=Inter:wght@400;500;700&display=swap">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"EducationalOrganization","name":"AthenaAI Technologies","alternateName":"אתנה AI","description":"סדנאות והרצאות בינה מלאכותית לבתי ספר","telephone":"+972524268076","areaServed":"IL","knowsAbout":["Artificial intelligence","AI education","Machine learning"]}
+</script>
+<style>
+:root{
+  --navy:#0e1630;--navy2:#111a32;--cy:#80f0ff;--ice:#c0f8ff;--tx:#fff;--mut:#b0bbd2;--soft:#e0e5ed;--line:#243046;
+  --grad:linear-gradient(90deg,#42f5dd 0%,#73c6ff 50%,#a17bff 100%);
+  --radial:radial-gradient(60% 45% at 54% 50%,#182f53 0%,#171a3a 65%,#0e1630 100%);
+  --wrap:1312px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--navy);color:var(--tx);font-family:Rubik,Heebo,'Segoe UI',Arial,sans-serif;line-height:1.45;overflow-x:hidden}
+h1,h2,h3,h4,p,ul,ol{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit}
+h1,h2,h3{text-wrap:balance}
+img{max-width:100%;height:auto;display:block}
+:focus-visible{outline:3px solid var(--cy);outline-offset:3px}
+.light :focus-visible,.form :focus-visible{outline-color:#1d4ed8}
+.skip{position:absolute;inset-inline-start:12px;top:-60px;background:var(--cy);color:var(--navy);padding:10px 16px;border-radius:8px;font-weight:700;z-index:50;text-decoration:none}
+.skip:focus{top:12px}
+.wrap{width:100%;max-width:calc(var(--wrap) + 2*24px);margin-inline:auto;padding-inline:24px}
+.cy-t{color:var(--cy)}
+.grad-t{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+section{position:relative;scroll-margin-top:96px}
+main{overflow-x:clip}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:8px 32px;border-radius:100px;font:500 20px/1.2 Heebo,Rubik,sans-serif;text-align:center;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .15s ease,filter .15s ease}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.05)}
+.btn .ar{font-family:Arial,sans-serif}
+.btn.cy{background:var(--cy);color:var(--navy);box-shadow:0 7px 22px rgba(255,255,255,.2)}
+.btn.grad{background:var(--grad);color:var(--navy);box-shadow:0 7px 22px rgba(67,133,255,.2)}
+.btn.ghost{background:transparent;color:#fff;border-color:#3c4f65}
+.btn.dark{background:#162036;color:#fff}
+.btn.full{width:100%}
+
+.tilt{display:inline-flex;align-items:center;justify-content:center;padding:6px 24px;border-radius:15px;background:var(--cy);color:var(--navy);font:700 clamp(24px,2.6vw,38px)/1.45 Rubik,sans-serif;transform:rotate(-1.63deg);white-space:nowrap}
+.tilt.grad{background:var(--grad);border-radius:18px;transform:rotate(-2.6deg)}
+
+/* header */
+.hdr{position:sticky;top:0;z-index:20;background:var(--navy)}
+.hdr-in{position:relative;display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:96px}
+.hdr-in::after{content:"";position:absolute;inset-inline:24px;bottom:0;height:1px;background:var(--line)}
+.logo{display:flex;align-items:center;gap:6px;text-decoration:none;flex:none}
+.logo svg{width:56px;height:56px}
+.logo-t{display:flex;flex-direction:column;font-family:Inter,sans-serif;line-height:1.1}
+.logo-t b{font-weight:700;font-size:21.6px;color:#fff}
+.logo-t b i{font-style:normal;color:var(--cy)}
+.logo-t small{font-size:10.4px;color:var(--mut);letter-spacing:.38em;margin-top:3px}
+.nav{display:flex;gap:23px;font:400 14px/1.45 Heebo,sans-serif;margin-inline:auto}
+.nav a{color:#fff;text-decoration:none;padding-block:10px;white-space:nowrap;text-align:center}
+.nav a:hover{color:var(--cy)}
+.hdr-act .btn{min-height:54px;padding-inline:30px;white-space:nowrap}
+@media (max-width:1180px){.nav{display:none}}
+@media (max-width:600px){.hdr-in{min-height:72px}.hdr-act .btn{min-height:44px;padding-inline:16px;font-size:15px}.logo svg{width:44px;height:44px}.logo-t b{font-size:18px}.logo-t small{font-size:9px}}
+
+/* hero */
+.hero{background:radial-gradient(62.6% 45.5% at 54% 52.7%,#153f60 0%,#171c3e 48%,#0e1630 100%);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px;align-items:center;min-height:712px;padding-block:96px 90px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border:1px solid #2e4a6e;border-radius:100px;background:rgba(128,240,255,.06);font:500 15px/1.3 Heebo,sans-serif;color:var(--ice)}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--cy);box-shadow:0 0 12px var(--cy)}
+h1{margin-top:22px;font:900 clamp(38px,4.2vw,60px)/1.28 Rubik,sans-serif;color:#fff}
+h1 .cy-t{display:block}
+.lead{margin-top:22px;font:700 clamp(18px,1.6vw,23px)/1.5 Rubik,sans-serif;max-width:660px;text-wrap:pretty}
+.lead-sm{margin-top:14px;font:400 clamp(16px,1.2vw,18px)/1.6 Rubik,sans-serif;max-width:660px;opacity:.85;text-wrap:pretty}
+.cta-row{display:flex;flex-wrap:wrap;gap:20px;margin-top:44px}
+.audiences{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.audiences span{padding:6px 14px;border-radius:100px;background:#16213b;border:1px solid var(--line);font:500 14px/1.3 Heebo,sans-serif;color:var(--soft)}
+
+/* hero art: a "lesson" window */
+.lesson{position:relative;background:#111a32;border:.8px solid #46699c;border-radius:18px;box-shadow:0 16px 56px rgba(74,88,217,.28);overflow:hidden}
+.lesson-head{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#19294c;padding:14px 20px}
+.lesson-head b{display:block;font:700 16px/1.4 Rubik,sans-serif}
+.lesson-head small{display:block;font:400 12px/1.4 Rubik,sans-serif;color:var(--cy)}
+.lesson-head .dots3{display:flex;gap:6px}.lesson-head .dots3 i{width:9px;height:9px;border-radius:50%;background:#2c3f63}
+.lesson-body{padding:22px 24px 26px;display:flex;flex-direction:column;gap:14px}
+.msg{max-width:84%;padding:10px 14px 12px;border-radius:12px;font:400 14.5px/1.5 Rubik,sans-serif}
+.msg small{display:block;font:500 11px/1.4 Rubik,sans-serif;margin-bottom:3px}
+.msg.kid{align-self:flex-start;background:var(--ice);color:var(--navy)}
+.msg.ai{align-self:flex-end;background:#16364a;color:#fff}
+.msg.ai small{color:var(--cy)}
+.train{margin-top:4px;background:#0a1020;border-radius:12px;padding:14px 16px}
+.train-t{display:flex;justify-content:space-between;font:500 12.5px/1.4 Heebo,sans-serif;color:#adbbd3;margin-bottom:10px}
+.train-t b{color:var(--cy);font-weight:600}
+.bar{height:10px;border-radius:10px;background:#1b2741;overflow:hidden}
+.bar i{display:block;height:100%;width:0;border-radius:10px;background:var(--grad);animation:fill 2.6s 0.6s cubic-bezier(.3,.7,.3,1) forwards}
+@keyframes fill{to{width:94%}}
+.labels{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.labels span{padding:5px 12px;border-radius:100px;border:1px solid rgba(128,240,255,.35);font:500 12.5px/1.3 Heebo,sans-serif;color:var(--ice)}
+.hero-art{position:relative}
+.float{position:absolute;z-index:2;display:flex;align-items:center;gap:10px;background:#fff;color:var(--navy);border-radius:14px;padding:10px 14px;box-shadow:0 12px 30px rgba(0,0,0,.35);font:600 13.5px/1.3 Heebo,sans-serif}
+.float .ic{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--grad);font-size:17px}
+.float.f1{top:-30px;inset-inline-end:-20px;transform:rotate(-3deg)}
+.float.f2{bottom:-26px;inset-inline-start:-18px;transform:rotate(2.5deg)}
+@media (max-width:960px){
+  .hero .wrap{grid-template-columns:1fr;min-height:0;padding-block:48px 72px;gap:48px}
+  .cta-row{margin-top:32px}
+  .hero-art{max-width:560px;width:100%;margin-inline:auto}
+  .float.f1{inset-inline-end:-6px}.float.f2{inset-inline-start:-6px}
+}
+@media (max-width:600px){.cta-row .btn{width:100%;font-size:17px;padding-inline:18px}.btn{font-size:17px}.tilt{white-space:normal;text-align:center}}
+
+/* stats */
+.stats{border-block:1px solid var(--line);background:var(--navy2)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding-block:34px}
+.stat b{display:block;font:900 clamp(28px,3vw,42px)/1.1 Rubik,sans-serif}
+.stat span{display:block;margin-top:6px;font:400 15px/1.45 Heebo,sans-serif;color:var(--mut)}
+@media (max-width:800px){.stats .wrap{grid-template-columns:repeat(2,1fr)}}
+
+/* why */
+.why{background:var(--radial);padding-block:120px 110px}
+.why .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:64px;align-items:start}
+.sec-h{font:700 clamp(28px,2.8vw,40px)/1.4 Rubik,sans-serif}
+.sec-p{margin-top:18px;font:400 clamp(16px,1.25vw,18px)/1.65 Rubik,sans-serif;color:var(--soft);max-width:620px;text-wrap:pretty}
+.why .tilt{margin-top:10px}
+.why-list{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.why-card{background:#111a32;border:1px solid var(--line);border-radius:18px;padding:26px 24px}
+.why-card .ic{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:rgba(128,240,255,.1);color:var(--cy);font-size:24px;margin-bottom:16px}
+.why-card h3{font:700 19px/1.35 Rubik,sans-serif}
+.why-card p{margin-top:8px;font:400 15px/1.6 Heebo,sans-serif;color:#bbc3d6}
+@media (max-width:960px){.why .wrap{grid-template-columns:1fr;gap:44px}}
+@media (max-width:560px){.why-list{grid-template-columns:1fr}}
+
+/* workshops catalog */
+.workshops{padding-block:110px;background:var(--navy)}
+.sec-top{display:flex;flex-direction:column;align-items:center;text-align:center;margin-bottom:56px}
+.sec-top .sec-p{margin-inline:auto}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{position:relative;display:flex;flex-direction:column;background:#111a32;border:1px solid var(--line);border-radius:22px;padding:30px 28px 28px;transition:transform .2s ease,border-color .2s ease}
+.card:hover{transform:translateY(-4px);border-color:#46699c}
+.card.hot{border-color:transparent;background:linear-gradient(#111a32,#111a32) padding-box,var(--grad) border-box;border:1.5px solid transparent}
+.badge{position:absolute;top:-14px;inset-inline-start:24px;padding:4px 14px;border-radius:100px;background:var(--grad);color:var(--navy);font:700 13px/1.5 Heebo,sans-serif}
+.card .age{align-self:flex-start;padding:5px 12px;border-radius:100px;background:rgba(128,240,255,.1);color:var(--cy);font:600 13px/1.3 Heebo,sans-serif}
+.card .emoji{font-size:34px;margin-top:18px}
+.card h3{margin-top:12px;font:700 22px/1.35 Rubik,sans-serif}
+.card .sub{margin-top:8px;font:400 15px/1.6 Heebo,sans-serif;color:#bbc3d6}
+.card ul{margin-top:18px;display:flex;flex-direction:column;gap:9px;flex:1}
+.card li{display:grid;grid-template-columns:22px 1fr;font:400 15px/1.5 Heebo,sans-serif;color:var(--soft)}
+.card li::before{content:"✓";color:var(--cy);font-weight:700}
+.card .meta{margin-top:22px;padding-top:16px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 18px;font:500 13.5px/1.4 Heebo,sans-serif;color:var(--mut)}
+@media (max-width:1060px){.cards{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:680px){.cards{grid-template-columns:1fr}}
+
+/* formats */
+.formats{background:var(--radial);padding-block:100px}
+.fmt-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.fmt{border-radius:22px;padding:32px 28px;background:rgba(17,26,50,.75);border:1px solid #2e4a6e;backdrop-filter:blur(4px)}
+.fmt .num{font:900 44px/1 Rubik,sans-serif}
+.fmt h3{margin-top:14px;font:700 21px/1.35 Rubik,sans-serif}
+.fmt p{margin-top:10px;font:400 15.5px/1.6 Heebo,sans-serif;color:#c4cbdc}
+.fmt .tagline{display:inline-block;margin-top:16px;font:600 14px/1.4 Heebo,sans-serif;color:var(--cy)}
+@media (max-width:900px){.fmt-grid{grid-template-columns:1fr}}
+
+/* process (light) */
+.light{background:#f4f5f8;color:#141321;padding-block:110px}
+.light .sec-h{color:#070a18}
+.light .sec-p{color:#3d4357}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.step{border-radius:22px;padding:30px 24px 32px;background:#fff;box-shadow:0 8px 28px rgba(20,19,33,.06)}
+.step:first-child{background:#0e1630;color:#fff}
+.step:last-child{background:var(--ice)}
+.step .n{font:500 44px/1 Rubik,sans-serif;color:#1d2a6a}
+.step:first-child .n{color:var(--cy)}
+.step h3{margin-top:18px;font:700 20px/1.35 Rubik,sans-serif}
+.step p{margin-top:10px;font:400 15.5px/1.6 Heebo,sans-serif;color:#40475a}
+.step:first-child p{color:#c9d1e3}
+.light .center{display:flex;justify-content:center;margin-top:48px}
+@media (max-width:1000px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.steps{grid-template-columns:1fr}}
+
+/* about */
+.about{background:var(--radial);padding-block:110px}
+.about .wrap{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:64px;align-items:center}
+.portrait{position:relative;border-radius:26px;overflow:hidden;background:#16213b;border:1px solid #2e4a6e;aspect-ratio:4/5}
+.portrait img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover}
+.portrait::before{content:"ע.ג";position:absolute;inset:0;display:grid;place-items:center;font:900 72px/1 Rubik,sans-serif;color:#2e4a6e}
+.portrait figcaption{z-index:2}
+.portrait figcaption{position:absolute;inset-inline:14px;bottom:14px;padding:10px 14px;border-radius:12px;background:rgba(14,22,48,.85);font:500 14px/1.4 Heebo,sans-serif}
+.creds{margin-top:28px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cred{display:flex;gap:12px;align-items:flex-start;padding:16px 18px;border-radius:16px;background:#111a32;border:1px solid var(--line)}
+.cred .ic{flex:none;font-size:22px;line-height:1.2}
+.cred b{display:block;font:700 16px/1.4 Rubik,sans-serif}
+.cred span{display:block;margin-top:2px;font:400 14px/1.5 Heebo,sans-serif;color:#bbc3d6}
+@media (max-width:900px){.about .wrap{grid-template-columns:1fr;gap:40px}.portrait{max-width:340px;margin-inline:auto;width:100%}}
+@media (max-width:560px){.creds{grid-template-columns:1fr}}
+
+/* faq */
+.faq{padding-block:110px;background:var(--navy)}
+.faq .wrap{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:64px;align-items:start}
+.faq h2{font:700 clamp(30px,3.4vw,50px)/1.25 Rubik,sans-serif}
+details{border-bottom:1px solid var(--line)}
+summary{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 0;cursor:pointer;list-style:none;font:500 clamp(17px,1.45vw,21px)/1.45 Rubik,sans-serif}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;border:1px solid #3c4f65;color:var(--cy);font:400 22px/1 Arial,sans-serif;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 0 24px;font:400 16px/1.7 Heebo,sans-serif;color:#c4cbdc;max-width:760px}
+@media (max-width:900px){.faq .wrap{grid-template-columns:1fr;gap:28px}}
+
+/* contact */
+.contact{background:radial-gradient(60% 41.4% at 54% 50.4%,#182f53 0%,#171a3a 65%,#0e1630 100%);padding-block:110px}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,560px);gap:64px;align-items:center}
+.contact h2{font:900 clamp(34px,4vw,58px)/1.2 Rubik,sans-serif}
+.contact .sec-p{margin-top:20px}
+.reach{margin-top:34px;display:flex;flex-direction:column;gap:14px}
+.reach a{display:inline-flex;align-items:center;gap:12px;text-decoration:none;font:500 18px/1.3 Heebo,sans-serif}
+.reach a:hover{color:var(--cy)}
+.reach .ic{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;border:1px solid #3c4f65;color:var(--cy)}
+.form{background:#fff;color:#080d19;border-radius:24px;padding:36px 32px;box-shadow:0 24px 70px rgba(0,0,0,.35)}
+.form h3{font:700 22px/1.35 Rubik,sans-serif;margin-bottom:22px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.f{display:flex;flex-direction:column;gap:6px;margin-bottom:14px;font:500 14px/1.3 Heebo,sans-serif;color:#2b3246}
+.f input,.f select,.f textarea{width:100%;min-height:48px;padding:10px 14px;border-radius:12px;border:1px solid #d3d8e3;background:#f7f8fb;font:400 16px Rubik,sans-serif;color:#080d19}
+.f textarea{min-height:84px;resize:vertical}
+.f input:focus,.f select:focus,.f textarea:focus{outline:none;border-color:#1d4ed8;background:#fff}
+.form .btn{margin-top:8px;font-size:18px}
+.status{min-height:22px;margin-top:12px;font:500 14px/1.4 Heebo,sans-serif;color:#2b3246}
+.status.err{color:#c0262d}
+.honey{position:absolute;inset-inline-start:-9999px;width:1px;height:1px;overflow:hidden}
+.done{text-align:center;padding:30px 0;color:#0e6b62}
+.done h3{margin-top:14px;color:#080d19}
+.done p{margin-top:8px;font:400 16px/1.6 Heebo,sans-serif;color:#40475a}
+@media (max-width:960px){.contact .wrap{grid-template-columns:1fr;gap:44px}}
+@media (max-width:520px){.row{grid-template-columns:1fr}.form{padding:28px 20px}}
+
+/* footer + whatsapp */
+.ftr{border-top:1px solid var(--line);padding-block:28px;font:400 14px/1.5 Heebo,sans-serif;color:var(--mut)}
+.ftr .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+.ftr a{text-decoration:none}.ftr a:hover{color:var(--cy)}
+.wa{position:fixed;z-index:30;bottom:18px;inset-inline-end:18px;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.35);transition:transform .15s}
+.wa:hover{transform:scale(1.06)}
+.wa svg{width:30px;height:30px}
+
+/* ===== light theme ===== */
+:root{--navy:#0e1630;--line:#e3e8f0;--mut:#5b6680;--soft:#2b3246;--teal:#0891b2;--bg:#f5f7fb;
+  --lradial:radial-gradient(60% 55% at 50% 45%,#e3f8ff 0%,#eef2fb 60%,#f5f7fb 100%)}
+body{background:var(--bg);color:var(--navy)}
+.lesson{color:#fff}
+:focus-visible{outline-color:#1d4ed8}
+.cy-t{color:var(--teal)}
+.grad-t{background:linear-gradient(90deg,#0fb5c9 0%,#3b82f6 55%,#7c3aed 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hdr{background:rgba(255,255,255,.92);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line)}
+.hdr-in::after{display:none}
+.nav a{color:var(--navy)}.nav a:hover{color:var(--teal)}
+.logo-t b{color:var(--navy)}.logo-t b i{color:var(--teal)}
+.hero{background:radial-gradient(55% 60% at 28% 45%,#d9f6ff 0%,#e9eefb 55%,#f5f7fb 100%)}
+.eyebrow{border-color:#bfe9f2;background:#e8fbff;color:#0e5a6b}
+.eyebrow i{background:var(--teal);box-shadow:0 0 10px rgba(8,145,178,.6)}
+h1{color:var(--navy)}
+.lead{color:var(--navy)}.lead-sm{color:#3d4357;opacity:1}
+.audiences span{background:#fff;border-color:var(--line);color:var(--soft)}
+.btn.ghost{color:var(--navy);border-color:#c9d2e0;background:#fff}
+.btn.grad{box-shadow:0 8px 22px rgba(59,130,246,.25)}
+.lesson{box-shadow:0 24px 60px rgba(14,22,48,.25)}
+.float{box-shadow:0 12px 30px rgba(14,22,48,.18);border:1px solid var(--line)}
+.stats{background:#fff;border-color:var(--line)}
+.stat span{color:var(--mut)}
+.why,.formats,.about{background:var(--lradial)}
+.sec-h{color:var(--navy)}.sec-p{color:#3d4357}
+.why-card,.card,.fmt,.cred{background:#fff;border-color:var(--line);box-shadow:0 8px 26px rgba(14,22,48,.06)}
+.why-card .ic{background:#e6fbff;color:var(--teal)}
+.why-card p,.card .sub,.fmt p,.cred span{color:#4a5368}
+.workshops{background:var(--bg)}
+.card:hover{border-color:#9fdcec}
+.card.hot{background:linear-gradient(#fff,#fff) padding-box,var(--grad) border-box;box-shadow:0 14px 40px rgba(59,130,246,.15)}
+.card .age{background:#e6fbff;color:#0e7490}
+.card li{color:var(--soft)}.card li::before{color:var(--teal)}
+.card .meta{color:var(--mut)}
+.fmt{backdrop-filter:none}.fmt .tagline{color:#0e7490}
+.light{background:#eaf2fb}
+.portrait{background:#e6ecf5;border-color:var(--line)}
+.portrait::before{color:#b8c4d8}
+.portrait figcaption{background:rgba(255,255,255,.92);color:var(--navy)}
+.faq{background:#fff}
+summary{color:var(--navy)}
+summary::after{border-color:#c9d2e0;color:var(--teal)}
+details p{color:#4a5368}
+.contact{background:radial-gradient(60% 60% at 70% 50%,#dff6ff 0%,#eef2fb 60%,#f5f7fb 100%)}
+.contact h2{color:var(--navy)}
+.reach a{color:var(--navy)}.reach a:hover{color:var(--teal)}
+.reach .ic{border-color:#c9d2e0;color:var(--teal);background:#fff}
+.form{box-shadow:0 24px 60px rgba(14,22,48,.12);border:1px solid var(--line)}
+.ftr{color:var(--mut);background:#fff}
+.ftr a:hover{color:var(--teal)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.bar i{animation:none;width:94%}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">דילוג לתוכן</a>
+
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="logo" href="#top" aria-label="AthenaAI Technologies">
+      <svg aria-hidden="true" viewBox="0 0 64 64"><defs><linearGradient id="lg-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a2a5c"/><stop offset="1" stop-color="#0b1226"/></linearGradient><linearGradient id="lg-a" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#80f0ff"/><stop offset="1" stop-color="#fff"/></linearGradient></defs><rect x="4" y="4" width="56" height="56" rx="13" fill="url(#lg-bg)"/><rect x="5" y="5" width="54" height="54" rx="12" fill="none" stroke="#80f0ff" stroke-opacity=".45" stroke-width="1.8"/><path d="M17 49 L32 15 L47 49" fill="none" stroke="url(#lg-a)" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M23.6 38 H27.4 M36.6 38 H40.4" stroke="#80f0ff" stroke-width="3.2" stroke-linecap="round"/><circle cx="32" cy="38" r="4.4" fill="#80f0ff"/><circle cx="32" cy="38" r="1.8" fill="#0b1226"/></svg>
+      <span class="logo-t" dir="ltr"><b>ATHENA<i>AI</i></b><small>TECHNOLOGIES</small></span>
+    </a>
+    <nav class="nav" aria-label="ניווט ראשי">
+      <a href="#why">למה AI בבית הספר?</a>
+      <a href="#workshops">הסדנאות</a>
+      <a href="#formats">מסלולים</a>
+      <a href="#process">איך זה עובד?</a>
+      <a href="#about">מי אנחנו</a>
+      <a href="#faq">שאלות נפוצות</a>
+    </nav>
+    <div class="hdr-act">
+      <a class="btn grad" href="#contact">תיאום סדנה <span class="ar" aria-hidden="true">←</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="eyebrow rv"><i></i>סדנאות והרצאות AI לבתי ספר</span>
+      <h1 class="rv">התלמידים כבר משתמשים ב-AI.<span class="cy-t">בואו נלמד אותם להבין אותו.</span></h1>
+      <p class="lead rv">סדנאות בינה מלאכותית חווייתיות ומעשיות, מכיתה ד׳ ועד י״ב, שהופכות סקרנות לידע אמיתי.</p>
+      <p class="lead-sm rv">התלמידים לא רק שומעים על AI. הם מאמנים מודל, בונים צ'אטבוט, יוצרים איתו ולומדים לזהות מתי הוא טועה. בהנחיית מומחי AI בוגרי אוניברסיטת בן-גוריון, בתוכן מותאם לגיל ולתוכנית הלימודים.</p>
+      <div class="cta-row rv">
+        <a class="btn grad" href="#contact">אני רוצה סדנה לבית הספר <span class="ar" aria-hidden="true">←</span></a>
+        <a class="btn ghost" href="#workshops">לקטלוג הסדנאות <span class="ar" aria-hidden="true">←</span></a>
+      </div>
+      <div class="audiences rv" aria-label="קהלי יעד">
+        <span>יסודי</span><span>חטיבת ביניים</span><span>תיכון</span><span>צוותי הוראה</span><span>הורים</span>
+      </div>
+    </div>
+
+    <div class="hero-art rv" aria-hidden="true">
+      <div class="float f1"><span class="ic">🧠</span>המודל של כיתה ז׳2 התאמן!</div>
+      <div class="lesson">
+        <div class="lesson-head">
+          <div><b>סדנת AI · כיתה ז׳</b><small>● שיעור פעיל עכשיו</small></div>
+          <div class="dots3"><i></i><i></i><i></i></div>
+        </div>
+        <div class="lesson-body">
+          <div class="msg kid"><small>נועה, כיתה ז׳</small>איך הצ'אטבוט יודע מה לענות לי? הוא באמת חושב?</div>
+          <div class="msg ai"><small>מנחה הסדנה</small>שאלה מעולה! הוא לא חושב כמונו. הוא למד מתוך המון טקסט לנחש מה המילה הבאה. עכשיו בואו נאמן מודל משלנו ונראה איך זה עובד מבפנים.</div>
+          <div class="train">
+            <div class="train-t"><span>מאמנים מודל לזיהוי תמונות</span><b>94% דיוק</b></div>
+            <div class="bar"><i></i></div>
+            <div class="labels"><span>🐶 כלב</span><span>🐱 חתול</span><span>🦊 שועל</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="float f2"><span class="ic">✨</span>30 תלמידים · 0 משועממים</div>
+    </div>
+  </div>
+</section>
+
+<section class="stats" aria-label="במספרים">
+  <div class="wrap">
+    <div class="stat rv"><b class="grad-t">ד׳–י״ב</b><span>תוכן מותאם לכל שכבת גיל</span></div>
+    <div class="stat rv"><b class="grad-t">100%</b><span>התנסות מעשית, לא רק הרצאה</span></div>
+    <div class="stat rv"><b class="grad-t">M.Sc</b><span>הנחיה של מומחי AI מבן-גוריון</span></div>
+    <div class="stat rv"><b class="grad-t">90 דק׳</b><span>ועד תוכנית שנתית מלאה</span></div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <div>
+      <h2 class="sec-h rv">בינה מלאכותית היא האוריינות החדשה.</h2>
+      <span class="tilt grad rv">ועדיף ללמוד אותה נכון.</span>
+      <p class="sec-p rv">רוב התלמידים כבר פותחים ChatGPT כדי להכין שיעורי בית, אבל מעטים מבינים איך זה עובד, מתי אפשר לסמוך עליו ומה קורה עם המידע שהם משתפים. הסדנאות שלנו נותנות להם את ההבנה הזו, בשפה שלהם ובגובה העיניים.</p>
+    </div>
+    <div class="why-list">
+      <div class="why-card rv"><div class="ic">🔍</div><h3>מבינים, לא רק משתמשים</h3><p>מה זה מודל, איך מכונה לומדת ולמה AI לפעמים "ממציא" תשובות.</p></div>
+      <div class="why-card rv"><div class="ic">🛠️</div><h3>לומדים דרך הידיים</h3><p>כל סדנה בנויה סביב משימה מעשית: מאמנים, בונים, יוצרים ומציגים.</p></div>
+      <div class="why-card rv"><div class="ic">🛡️</div><h3>שימוש אחראי ובטוח</h3><p>פרטיות, דיפפייק, הטיות וזכויות יוצרים. חשיבה ביקורתית שנשארת לכל החיים.</p></div>
+      <div class="why-card rv"><div class="ic">🚀</div><h3>מיומנויות לעתיד</h3><p>הנדסת פרומפטים, חשיבה חישובית ויצירתיות, הכלים שהם יצטרכו בכל מקצוע.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="workshops" id="workshops">
+  <div class="wrap">
+    <div class="sec-top">
+      <h2 class="sec-h rv">קטלוג הסדנאות</h2>
+      <p class="sec-p rv">כל סדנה מותאמת לשכבת הגיל, לרמת הכיתה ולציוד שיש בבית הספר. אפשר לבחור סדנה בודדת או לשלב כמה לתוכנית רצופה.</p>
+    </div>
+    <div class="cards">
+      <article class="card rv">
+        <span class="age">כיתות ד׳–ו׳</span>
+        <div class="emoji" aria-hidden="true">🤖</div>
+        <h3>הכירו את ה-AI</h3>
+        <p class="sub">מסע ראשון לעולם הבינה המלאכותית, דרך משחק, ניסוי וגילוי.</p>
+        <ul><li>מה ההבדל בין מחשב רגיל למכונה שלומדת?</li><li>מאמנים יחד מודל שמזהה תמונות וקולות</li><li>משחק "אדם או מכונה?"</li></ul>
+        <div class="meta"><span>⏱ 90 דקות</span><span>👥 עד כיתה שלמה</span></div>
+      </article>
+      <article class="card hot rv">
+        <span class="badge">הכי מבוקשת</span>
+        <span class="age">כיתות ז׳–ט׳</span>
+        <div class="emoji" aria-hidden="true">🎨</div>
+        <h3>יוצרים עם AI</h3>
+        <p class="sub">התלמידים הופכים מצרכנים ליוצרים: סיפורים, תמונות, מוזיקה ומצגות.</p>
+        <ul><li>הנדסת פרומפטים: איך לבקש נכון ולקבל תוצאה טובה</li><li>פרויקט יצירה קבוצתי עם כלי AI</li><li>דיון: של מי היצירה? זכויות יוצרים ומקוריות</li></ul>
+        <div class="meta"><span>⏱ 90 דקות או סדרה</span><span>💻 עם מחשבים או בלי</span></div>
+      </article>
+      <article class="card rv">
+        <span class="age">כיתות ט׳–י״ב</span>
+        <div class="emoji" aria-hidden="true">💬</div>
+        <h3>בונים צ'אטבוט משלנו</h3>
+        <p class="sub">מאחורי הקלעים של מודלי שפה, ובניית בוט אמיתי בכיתה.</p>
+        <ul><li>איך עובד מודל שפה גדול (LLM), בלי נוסחאות מפחידות</li><li>בונים צ'אטבוט שעונה על שאלות בנושא שהכיתה בוחרת</li><li>בודקים, משפרים ומציגים לכיתה</li></ul>
+        <div class="meta"><span>⏱ 2 מפגשים ומעלה</span><span>💻 נדרשים מחשבים</span></div>
+      </article>
+      <article class="card rv">
+        <span class="age">כל הגילאים</span>
+        <div class="emoji" aria-hidden="true">🛡️</div>
+        <h3>גולשים חכם בעידן ה-AI</h3>
+        <p class="sub">חשיבה ביקורתית, בטיחות ואתיקה, מותאם לכל שכבה.</p>
+        <ul><li>איך מזהים דיפפייק ומידע שגוי</li><li>מה לא כדאי לשתף עם צ'אטבוט, ולמה</li><li>הטיות באלגוריתמים ומה אפשר לעשות איתן</li></ul>
+        <div class="meta"><span>⏱ 45–90 דקות</span><span>🎤 מתאים גם להרצאה לשכבה</span></div>
+      </article>
+      <article class="card rv">
+        <span class="age">צוותי הוראה</span>
+        <div class="emoji" aria-hidden="true">👩‍🏫</div>
+        <h3>AI בחדר המורים</h3>
+        <p class="sub">השתלמות מעשית שחוסכת למורים זמן כבר מהיום הראשון.</p>
+        <ul><li>הכנת מערכי שיעור, דפי עבודה ומבחנים עם AI</li><li>מתן משוב מותאם אישית לתלמידים</li><li>איך מתמודדים עם עבודות שנכתבו ב-AI</li></ul>
+        <div class="meta"><span>⏱ 3 שעות או סדרה</span><span>💻 עם מחשבים</span></div>
+      </article>
+      <article class="card rv">
+        <span class="age">הורים</span>
+        <div class="emoji" aria-hidden="true">🏠</div>
+        <h3>הרצאה להורים: הילדים וה-AI</h3>
+        <p class="sub">מה הילדים עושים עם AI, מה הסיכונים ואיך מלווים אותם נכון.</p>
+        <ul><li>הכלים שהילדים משתמשים בהם היום</li><li>סימנים לשימוש לא בריא, ואיך מדברים על זה בבית</li><li>הזדמנויות: איך AI יכול לעזור בלמידה</li></ul>
+        <div class="meta"><span>⏱ 60–75 דקות</span><span>🎤 ערב הורים / זום</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="formats" id="formats">
+  <div class="wrap">
+    <div class="sec-top">
+      <h2 class="sec-h rv">בוחרים את המסלול שמתאים לבית הספר</h2>
+      <p class="sec-p rv">מחוויה חד-פעמית ועד תוכנית שנתית שמלווה את התלמידים לאורך כל השנה.</p>
+    </div>
+    <div class="fmt-grid">
+      <div class="fmt rv"><div class="num grad-t">01</div><h3>סדנה חד-פעמית</h3><p>מפגש של 90 דקות שמדליק את הסקרנות. מתאים ליום שיא, לשבוע מדע או לפתיחת שנה.</p><span class="tagline">הדרך הכי מהירה להתחיל</span></div>
+      <div class="fmt rv"><div class="num grad-t">02</div><h3>סדרת מפגשים</h3><p>4 עד 8 מפגשים שבונים ידע לעומק ומסתיימים בפרויקט שהתלמידים מציגים בגאווה.</p><span class="tagline">למידה עמוקה עם תוצר</span></div>
+      <div class="fmt rv"><div class="num grad-t">03</div><h3>יום שיא / האקתון AI</h3><p>יום שלם של אתגרים בקבוצות, שבו התלמידים פותרים בעיה אמיתית בעזרת AI.</p><span class="tagline">חוויה שזוכרים</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="light" id="process">
+  <div class="wrap">
+    <div class="sec-top">
+      <h2 class="sec-h rv">איך זה עובד?</h2>
+      <p class="sec-p rv">תהליך פשוט וקצר, בלי כאב ראש לצוות בית הספר.</p>
+    </div>
+    <div class="steps">
+      <div class="step rv"><div class="n">01</div><h3>שיחת תיאום</h3><p>מבינים מה בית הספר צריך: שכבות גיל, מספר כיתות, מטרות וציוד קיים.</p></div>
+      <div class="step rv"><div class="n">02</div><h3>התאמת התוכן</h3><p>בונים תוכנית מותאמת לגיל ולתוכנית הלימודים, ושולחים אותה לאישור מראש.</p></div>
+      <div class="step rv"><div class="n">03</div><h3>הסדנה בכיתה</h3><p>מנחה מקצועי מגיע עם כל מה שצריך ומעביר חוויה מעשית ומרתקת.</p></div>
+      <div class="step rv"><div class="n">04</div><h3>משוב והמשך</h3><p>חומרי המשך לתלמידים ולמורים, ושיחת משוב לשיפור המפגשים הבאים.</p></div>
+    </div>
+    <div class="center rv"><a class="btn grad" href="#contact">בואו נתאם שיחה <span class="ar" aria-hidden="true">←</span></a></div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <figure class="portrait rv">
+      <img src="https://athenaai-technologies.com/assets/idan.webp?v=3" alt="עידן גל, מייסד AthenaAI Technologies" loading="lazy" width="380" height="475" onerror="this.remove()">
+      <figcaption>עידן גל, מייסד AthenaAI Technologies</figcaption>
+    </figure>
+    <div>
+      <h2 class="sec-h rv">נעים להכיר, עידן</h2>
+      <p class="sec-p rv">אני עידן גל, מדען נתונים עם תואר ראשון ותואר שני בהנדסת מערכות מידע מאוניברסיטת בן-גוריון, עם התמחות בבינה מלאכותית. אני בונה מערכות AI ביום-יום, ואוהב לא פחות להסביר אותן. ב-AthenaAI אני מביא את הידע הזה לכיתה, בשפה שילדים ובני נוער מתחברים אליה.</p>
+      <p class="sec-p rv">לצידי צוות מנחים של סטודנטים ובוגרים מבן-גוריון בתחומי ה-AI והמחשוב, שעוברים הכשרה ייעודית ומעבירים את התוכן ברמה אחידה וגבוהה.</p>
+      <div class="creds">
+        <div class="cred rv"><span class="ic">🎓</span><div><b>M.Sc בהנדסת מערכות מידע</b><span>התמחות בבינה מלאכותית, אוניברסיטת בן-גוריון</span></div></div>
+        <div class="cred rv"><span class="ic">🧪</span><div><b>ניסיון מעשי בתעשייה</b><span>פיתוח מערכות נתונים ו-AI בפועל</span></div></div>
+        <div class="cred rv"><span class="ic">🧑‍🏫</span><div><b>צוות מנחים מקצועי</b><span>סטודנטים ובוגרי AI ומחשוב שעברו הכשרה</span></div></div>
+        <div class="cred rv"><span class="ic">📚</span><div><b>תוכן שמתעדכן כל הזמן</b><span>ה-AI משתנה מהר, והסדנאות משתנות איתו</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap">
+    <h2 class="rv">כל מה שכדאי לדעת<br><span class="cy-t">לפני שמתחילים.</span></h2>
+    <div>
+      <details class="rv"><summary>לאילו גילאים הסדנאות מתאימות?</summary><p>מכיתה ד׳ ועד י״ב, וגם לצוותי הוראה ולהורים. כל סדנה נבנית מחדש לפי שכבת הגיל, כך שתלמידי כיתה ה׳ ותלמידי י״א יקבלו חוויה שונה לגמרי ברמת התוכן ובסוג המשימות.</p></details>
+      <details class="rv"><summary>אפשר להזמין דרך מערכת גפן?</summary><p>אנחנו בתהליך הצטרפות למערכת גפן של משרד החינוך. השאירו פרטים ונעדכן אתכם ברגע שהתוכנית זמינה לרכישה, ובינתיים נשמח לתאם סדנה גם בדרכים אחרות.</p></details>
+      <details class="rv"><summary>צריך מחשבים או ציוד מיוחד?</summary><p>לא בהכרח. לחלק מהסדנאות יש גרסה שעובדת עם מקרן בלבד, ולחלקן כדאי מחשבים או טאבלטים לתלמידים. בשיחת התיאום נתאים את הסדנה לציוד שיש בבית הספר.</p></details>
+      <details class="rv"><summary>מה לגבי פרטיות ובטיחות התלמידים?</summary><p>זה עיקרון מרכזי אצלנו. תלמידים לא נדרשים לפתוח חשבונות אישיים או למסור מידע אישי, ואנחנו עובדים עם כלים מתאימים לגיל. נושא השימוש הבטוח והאחראי ב-AI הוא חלק מכל סדנה.</p></details>
+      <details class="rv"><summary>כמה תלמידים יכולים להשתתף?</summary><p>סדנה מעשית מתאימה לכיתה אחת (עד כ-35 תלמידים). להרצאה לשכבה שלמה או לערב הורים אין מגבלה מעשית. אפשר גם לתאם כמה כיתות ברצף באותו יום.</p></details>
+      <details class="rv"><summary>איך מקבלים הצעת מחיר?</summary><p>ממלאים את הטופס בתחתית העמוד או שולחים הודעת וואטסאפ. נחזור אליכם תוך יום עסקים עם הצעה מותאמת למספר הכיתות, למסלול ולמיקום.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2 class="rv">בואו נביא את ה-AI<br><span class="grad-t">לכיתה שלכם.</span></h2>
+      <p class="sec-p rv">השאירו פרטים ונחזור אליכם עם הצעה מותאמת לבית הספר. שיחת התיאום ללא עלות וללא התחייבות.</p>
+      <div class="reach rv">
+        <a href="tel:+972524268076"><span class="ic" aria-hidden="true">☎</span><span dir="ltr">052-426-8076</span></a>
+        <a href="https://wa.me/972524268076?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20%D7%A1%D7%93%D7%A0%D7%90%D7%95%D7%AA%20%D7%94-AI%20%D7%9C%D7%91%D7%AA%D7%99%20%D7%A1%D7%A4%D7%A8" target="_blank" rel="noopener"><span class="ic" aria-hidden="true">💬</span>וואטסאפ</a>
+        <a href="mailto:idangal2426@gmail.com"><span class="ic" aria-hidden="true">✉</span><span dir="ltr">idangal2426@gmail.com</span></a>
+      </div>
+    </div>
+
+    <form class="form rv" id="form" novalidate>
+      <h3>מלאו פרטים ונחזור אליכם בהקדם</h3>
+      <div class="row">
+        <label class="f"><span>שם מלא</span><input type="text" name="name" autocomplete="name" placeholder="השם שלך"></label>
+        <label class="f"><span>תפקיד</span><input type="text" name="role" placeholder="מנהל/ת, רכז/ת, מורה..."></label>
+      </div>
+      <label class="f"><span>בית הספר / המוסד</span><input type="text" name="business" autocomplete="organization" placeholder="שם בית הספר ויישוב"></label>
+      <div class="row">
+        <label class="f"><span>טלפון</span><input type="tel" name="phone" autocomplete="tel" dir="ltr" placeholder="050-0000000"></label>
+        <label class="f"><span>דוא״ל</span><input type="email" name="email" autocomplete="email" dir="ltr" placeholder="name@school.org.il"></label>
+      </div>
+      <label class="f"><span>מה מעניין אתכם?</span>
+        <select name="pkg">
+          <option value="">בחרו אפשרות</option>
+          <option>סדנה ליסודי (ד׳–ו׳)</option>
+          <option>סדנה לחטיבת ביניים</option>
+          <option>סדנה לתיכון</option>
+          <option>השתלמות לצוות הוראה</option>
+          <option>הרצאה להורים</option>
+          <option>יום שיא / האקתון</option>
+          <option>עדיין לא בטוח/ה, אשמח לייעוץ</option>
+        </select>
+      </label>
+      <label class="f"><span>הערות (לא חובה)</span><textarea name="notes" placeholder="מספר כיתות, תאריכים אפשריים, ציוד קיים..."></textarea></label>
+      <label class="honey" aria-hidden="true">לא למילוי<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label>
+      <button type="submit" class="btn grad full" id="send">שלחו לי הצעה לבית הספר <span class="ar" aria-hidden="true">←</span></button>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> AthenaAI Technologies · סדנאות בינה מלאכותית לבתי ספר</span>
+    <a href="https://athenaai-technologies.com/" target="_blank" rel="noopener">דפי נחיתה עם AI לעסקים ←</a>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/972524268076?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20%D7%A1%D7%93%D7%A0%D7%90%D7%95%D7%AA%20%D7%94-AI%20%D7%9C%D7%91%D7%AA%D7%99%20%D7%A1%D7%A4%D7%A8" target="_blank" rel="noopener" aria-label="שליחת הודעת וואטסאפ">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3.2 29l7.3-1.9c1.8 1 3.9 1.5 5.9 1.5h.1c7 0 12.7-5.6 12.7-12.6C29.2 8.6 23 3 16 3zm0 23.1h-.1c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.3 1.1 1.2-4.2-.3-.4c-1-1.6-1.5-3.5-1.5-5.4 0-5.8 4.8-10.5 10.7-10.5 5.8 0 10.6 4.7 10.6 10.5 0 5.8-4.8 10.5-10.6 10.5zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.7-.4z"/></svg>
+</a>
+
+<script>
+/* Leads go to the same Google Apps Script endpoint as the main site.
+   The "page" field tells the two sources apart; "package" holds the workshop type
+   and "notes" folds role + free text so the existing sheet columns keep working. */
+var LEAD_ENDPOINT = "https://script.google.com/macros/s/AKfycbyeWjgWJj2WjuvwAUGXWPC5WScvYsfdPjKma7GmBhAJwsepgV5Hn9V8MaSbr8QRqBPt9g/exec";
+
+document.getElementById("yr").textContent = new Date().getFullYear();
+
+function setStatus(t, err){ var s = document.getElementById("status"); s.textContent = t; s.className = "status" + (err ? " err" : ""); }
+
+document.getElementById("form").addEventListener("submit", function(e){
+  e.preventDefault();
+  var f = e.target, el = f.elements, btn = document.getElementById("send");
+  if(el._honey.value) return;
+  var name = el.name.value.trim(), phone = el.phone.value.trim(), email = el.email.value.trim();
+  if(!name || (!phone && !email)){ setStatus("נא למלא שם וטלפון או דוא״ל, כדי שנוכל לחזור אליכם.", true); return; }
+  var pkg = el.pkg.value, role = el.role.value.trim(), notes = el.notes.value.trim();
+  var data = new URLSearchParams();
+  data.append("name", name);
+  data.append("business", el.business.value.trim());
+  data.append("phone", phone);
+  data.append("email", email);
+  data.append("package", "סדנאות AI" + (pkg ? " · " + pkg : "") + (role ? " · תפקיד: " + role : "") + (notes ? " · " + notes : ""));
+  data.append("page", location.origin + location.pathname);
+  btn.disabled = true; setStatus("שולח...", false);
+  fetch(LEAD_ENDPOINT, { method: "POST", body: data })
+    .then(function(r){ return r.json(); })
+    .then(function(d){
+      if(!d || d.ok !== true) throw new Error("rejected");
+      f.innerHTML = '<div class="done" role="status"><svg aria-hidden="true" width="56" height="56" viewBox="0 0 24 24" fill="none" style="margin-inline:auto"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/><path d="M7.5 12.5l3 3 6-6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>תודה! הפרטים התקבלו.</h3><p>נחזור אליכם תוך יום עסקים עם הצעה מותאמת לבית הספר.</p></div>';
+    })
+    .catch(function(){ btn.disabled = false; setStatus("משהו השתבש בשליחה. אפשר לנסות שוב או לכתוב לנו בוואטסאפ.", true); });
+});
+
+/* Fade-up reveal on scroll; everything stays visible without IntersectionObserver or with reduced motion. */
+(function(){
+  var els = document.querySelectorAll(".rv");
+  if(!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches){ els.forEach(function(x){ x.classList.add("in"); }); return; }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); } });
+  }, { rootMargin: "0px 0px -8% 0px" });
+  els.forEach(function(x, i){ x.style.transitionDelay = (i % 4) * 70 + "ms"; io.observe(x); });
+})();
+</script>
+</body>
+</html>
