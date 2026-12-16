@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>סדנאות והרצאות בינה מלאכותית לבתי ספר | AthenaAI</title>
-<meta name="description" content="סדנאות והרצאות בינה מלאכותית לתלמידים, למורים ולהורים. חוויה מעשית ומרתקת שמלמדת להבין AI, ליצור איתו ולהשתמש בו באחריות. בהנחיית מומחי AI מאוניברסיטת בן-גוריון.">
+<title>סדנאות והרצאות בינה מלאכותית | AthenaAI</title>
+<meta name="description" content="סדנאות והרצאות בינה מלאכותית למבוגרים, לצוותים, לארגונים ולבתי ספר. חוויה מעשית ומרתקת שמלמדת להבין AI, ליצור איתו ולהשתמש בו באחריות. בהנחיית מומחי AI מאוניברסיטת בן-גוריון.">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="he_IL">
-<meta property="og:title" content="סדנאות בינה מלאכותית לבתי ספר | AthenaAI">
-<meta property="og:description" content="סדנאות AI מעשיות לתלמידים מכיתה ד׳ ועד י״ב, להשתלמויות מורים ולהורים.">
+<meta property="og:title" content="סדנאות והרצאות בינה מלאכותית | AthenaAI">
+<meta property="og:description" content="סדנאות AI מעשיות למבוגרים, לצוותים ולארגונים, ותוכניות לימוד לבתי ספר מכיתה ד׳ ועד י״ב.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;700;900&family=Heebo:wght@400;500;600;700&family=Inter:wght@400;500;700&display=swap">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"EducationalOrganization","name":"AthenaAI Technologies","alternateName":"אתנה AI","description":"סדנאות והרצאות בינה מלאכותית לבתי ספר","telephone":"+972524268076","areaServed":"IL","knowsAbout":["Artificial intelligence","AI education","Machine learning"]}
+{"@context":"https://schema.org","@type":"EducationalOrganization","name":"AthenaAI Technologies","alternateName":"אתנה AI","description":"סדנאות והרצאות בינה מלאכותית למבוגרים, לארגונים ולבתי ספר","telephone":"+972524268076","areaServed":"IL","knowsAbout":["Artificial intelligence","AI education","Machine learning"]}
 </script>
 <style>
 :root{
@@ -301,6 +301,21 @@ details p{color:#4a5368}
 .ftr{color:var(--mut);background:#fff}
 .ftr a:hover{color:var(--teal)}
 
+/* schools programs */
+.schools{background:#fff;padding-block:110px;border-block:1px solid var(--line)}
+.schools .sec-top .eyebrow{align-self:center}
+.prog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.prog{background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:28px 26px}
+.prog .age{display:inline-block;padding:5px 12px;border-radius:100px;background:#e6fbff;color:#0e7490;font:600 13px/1.3 Heebo,sans-serif}
+.prog h3{margin-top:14px;font:700 22px/1.35 Rubik,sans-serif}
+.prog .sub{margin-top:8px;font:400 15px/1.6 Heebo,sans-serif;color:#4a5368}
+.prog ol{margin-top:18px;display:flex;flex-direction:column;gap:10px}
+.prog li{padding:10px 14px;border-radius:12px;background:#fff;border:1px solid var(--line);font:400 15px/1.5 Heebo,sans-serif;color:var(--soft)}
+.prog li b{color:#0e7490;font-weight:600}
+.schools .note{margin-top:28px;text-align:center;font:500 15.5px/1.6 Heebo,sans-serif;color:#4a5368}
+.schools .center{display:flex;justify-content:center;margin-top:22px}
+@media (max-width:960px){.prog-grid{grid-template-columns:1fr}}
+
 /* reveal */
 .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
 .rv.in{opacity:1;transform:none}
@@ -317,8 +332,9 @@ details p{color:#4a5368}
       <span class="logo-t" dir="ltr"><b>ATHENA<i>AI</i></b><small>TECHNOLOGIES</small></span>
     </a>
     <nav class="nav" aria-label="ניווט ראשי">
-      <a href="#why">למה AI בבית הספר?</a>
+      <a href="#why">למה ללמוד AI?</a>
       <a href="#workshops">הסדנאות</a>
+      <a href="#schools">לבתי ספר</a>
       <a href="#formats">מסלולים</a>
       <a href="#process">איך זה עובד?</a>
       <a href="#about">מי אנחנו</a>
@@ -335,16 +351,16 @@ details p{color:#4a5368}
 <section class="hero" id="top">
   <div class="wrap">
     <div class="hero-copy">
-      <span class="eyebrow rv"><i></i>סדנאות והרצאות AI לבתי ספר</span>
-      <h1 class="rv">התלמידים כבר משתמשים ב-AI.<span class="cy-t">בואו נלמד אותם להבין אותו.</span></h1>
-      <p class="lead rv">סדנאות בינה מלאכותית חווייתיות ומעשיות, מכיתה ד׳ ועד י״ב, שהופכות סקרנות לידע אמיתי.</p>
-      <p class="lead-sm rv">התלמידים לא רק שומעים על AI. הם מאמנים מודל, בונים צ'אטבוט, יוצרים איתו ולומדים לזהות מתי הוא טועה. בהנחיית מומחי AI בוגרי אוניברסיטת בן-גוריון, בתוכן מותאם לגיל ולתוכנית הלימודים.</p>
+      <span class="eyebrow rv"><i></i>סדנאות והרצאות בינה מלאכותית</span>
+      <h1 class="rv">כולם כבר משתמשים ב-AI.<span class="cy-t">בואו נלמד להבין אותו.</span></h1>
+      <p class="lead rv">סדנאות והרצאות AI מעשיות למבוגרים, לצוותים ולארגונים, וגם תוכניות לימוד לבתי ספר.</p>
+      <p class="lead-sm rv">המשתתפים לא רק שומעים על AI. הם עובדים איתו בפועל: כותבים פרומפטים נכונים, בונים צ'אטבוט, חוסכים שעות עבודה ולומדים לזהות מתי הוא טועה. בהנחיית מומחי AI בוגרי אוניברסיטת בן-גוריון, בתוכן שמותאם לקהל שלכם.</p>
       <div class="cta-row rv">
-        <a class="btn grad" href="#contact">אני רוצה סדנה לבית הספר <span class="ar" aria-hidden="true">←</span></a>
+        <a class="btn grad" href="#contact">אני רוצה לתאם סדנה <span class="ar" aria-hidden="true">←</span></a>
         <a class="btn ghost" href="#workshops">לקטלוג הסדנאות <span class="ar" aria-hidden="true">←</span></a>
       </div>
       <div class="audiences rv" aria-label="קהלי יעד">
-        <span>יסודי</span><span>חטיבת ביניים</span><span>תיכון</span><span>צוותי הוראה</span><span>הורים</span>
+        <span>מבוגרים</span><span>צוותים וארגונים</span><span>צוותי הוראה</span><span>הורים</span><span>בתי ספר (ד׳–י״ב)</span>
       </div>
     </div>
 
@@ -358,7 +374,7 @@ details p{color:#4a5368}
 
 <section class="stats" aria-label="במספרים">
   <div class="wrap">
-    <div class="stat rv"><b class="grad-t">ד׳–י״ב</b><span>תוכן מותאם לכל שכבת גיל</span></div>
+    <div class="stat rv"><b class="grad-t">לכל גיל</b><span>מכיתה ד׳ ועד מבוגרים וארגונים</span></div>
     <div class="stat rv"><b class="grad-t">100%</b><span>התנסות מעשית, לא רק הרצאה</span></div>
     <div class="stat rv"><b class="grad-t">M.Sc</b><span>הנחיה של מומחי AI מבן-גוריון</span></div>
     <div class="stat rv"><b class="grad-t">90 דק׳</b><span>ועד תוכנית שנתית מלאה</span></div>
@@ -370,13 +386,13 @@ details p{color:#4a5368}
     <div>
       <h2 class="sec-h rv">בינה מלאכותית היא האוריינות החדשה.</h2>
       <span class="tilt grad rv">ועדיף ללמוד אותה נכון.</span>
-      <p class="sec-p rv">רוב התלמידים כבר פותחים ChatGPT כדי להכין שיעורי בית, אבל מעטים מבינים איך זה עובד, מתי אפשר לסמוך עליו ומה קורה עם המידע שהם משתפים. הסדנאות שלנו נותנות להם את ההבנה הזו, בשפה שלהם ובגובה העיניים.</p>
+      <p class="sec-p rv">רוב האנשים כבר פותחים ChatGPT בעבודה ובבית, אבל מעטים מבינים איך הוא עובד, מתי אפשר לסמוך עליו ואיך להוציא ממנו את המקסימום. הסדנאות שלנו נותנות את ההבנה הזו, בשפה פשוטה ובגובה העיניים.</p>
     </div>
     <div class="why-list">
       <div class="why-card rv"><div class="ic">🔍</div><h3>מבינים, לא רק משתמשים</h3><p>מה זה מודל, איך מכונה לומדת ולמה AI לפעמים "ממציא" תשובות.</p></div>
       <div class="why-card rv"><div class="ic">🛠️</div><h3>לומדים דרך הידיים</h3><p>כל סדנה בנויה סביב משימה מעשית: מאמנים, בונים, יוצרים ומציגים.</p></div>
       <div class="why-card rv"><div class="ic">🛡️</div><h3>שימוש אחראי ובטוח</h3><p>פרטיות, דיפפייק, הטיות וזכויות יוצרים. חשיבה ביקורתית שנשארת לכל החיים.</p></div>
-      <div class="why-card rv"><div class="ic">🚀</div><h3>מיומנויות לעתיד</h3><p>הנדסת פרומפטים, חשיבה חישובית ויצירתיות, הכלים שהם יצטרכו בכל מקצוע.</p></div>
+      <div class="why-card rv"><div class="ic">🚀</div><h3>חוסכים זמן כבר מחר</h3><p>הנדסת פרומפטים, אוטומציה וכלים שאפשר להתחיל להשתמש בהם מיד אחרי הסדנה.</p></div>
     </div>
   </div>
 </section>
@@ -385,41 +401,41 @@ details p{color:#4a5368}
   <div class="wrap">
     <div class="sec-top">
       <h2 class="sec-h rv">קטלוג הסדנאות</h2>
-      <p class="sec-p rv">כל סדנה מותאמת לשכבת הגיל, לרמת הכיתה ולציוד שיש בבית הספר. אפשר לבחור סדנה בודדת או לשלב כמה לתוכנית רצופה.</p>
+      <p class="sec-p rv">סדנאות למבוגרים, לצוותים ולארגונים. כל סדנה מותאמת לקהל, לרמת הידע ולמטרות שלכם, ואפשר לשלב כמה סדנאות לתוכנית רצופה.</p>
     </div>
     <div class="cards">
       <article class="card rv">
-        <span class="age">כיתות ד׳–ו׳</span>
-        <div class="emoji" aria-hidden="true">🤖</div>
-        <h3>הכירו את ה-AI</h3>
-        <p class="sub">מסע ראשון לעולם הבינה המלאכותית, דרך משחק, ניסוי וגילוי.</p>
-        <ul><li>מה ההבדל בין מחשב רגיל למכונה שלומדת?</li><li>מאמנים יחד מודל שמזהה תמונות וקולות</li><li>משחק "אדם או מכונה?"</li></ul>
-        <div class="meta"><span>⏱ 90 דקות</span><span>👥 עד כיתה שלמה</span></div>
+        <span class="age">מבוגרים וצוותים</span>
+        <div class="emoji" aria-hidden="true">💼</div>
+        <h3>AI בעבודה היומיומית</h3>
+        <p class="sub">איך לעבוד עם ChatGPT ודומיו כדי לחסוך שעות כל שבוע.</p>
+        <ul><li>כתיבה, סיכום ותרגום מסמכים ומיילים</li><li>ניתוח טבלאות ונתונים בלי נוסחאות</li><li>תרגול מעשי על משימות אמיתיות מהעבודה שלכם</li></ul>
+        <div class="meta"><span>⏱ 3 שעות או סדרה</span><span>💻 עם מחשבים ניידים</span></div>
       </article>
       <article class="card hot rv">
         <span class="badge">הכי מבוקשת</span>
-        <span class="age">כיתות ז׳–ט׳</span>
-        <div class="emoji" aria-hidden="true">🎨</div>
-        <h3>יוצרים עם AI</h3>
-        <p class="sub">התלמידים הופכים מצרכנים ליוצרים: סיפורים, תמונות, מוזיקה ומצגות.</p>
-        <ul><li>הנדסת פרומפטים: איך לבקש נכון ולקבל תוצאה טובה</li><li>פרויקט יצירה קבוצתי עם כלי AI</li><li>דיון: של מי היצירה? זכויות יוצרים ומקוריות</li></ul>
-        <div class="meta"><span>⏱ 90 דקות או סדרה</span><span>💻 עם מחשבים או בלי</span></div>
+        <span class="age">מבוגרים וצוותים</span>
+        <div class="emoji" aria-hidden="true">🎯</div>
+        <h3>הנדסת פרומפטים</h3>
+        <p class="sub">האומנות לבקש נכון מ-AI ולקבל תוצאה מדויקת בפעם הראשונה.</p>
+        <ul><li>המבנה של פרומפט טוב, עם דוגמאות לפני ואחרי</li><li>תבניות מוכנות לשימוש חוזר</li><li>איך מזהים "הזיות" ובודקים תשובות</li></ul>
+        <div class="meta"><span>⏱ 3 שעות</span><span>💻 עם מחשבים ניידים</span></div>
       </article>
       <article class="card rv">
-        <span class="age">כיתות ט׳–י״ב</span>
-        <div class="emoji" aria-hidden="true">💬</div>
-        <h3>בונים צ'אטבוט משלנו</h3>
-        <p class="sub">מאחורי הקלעים של מודלי שפה, ובניית בוט אמיתי בכיתה.</p>
-        <ul><li>איך עובד מודל שפה גדול (LLM), בלי נוסחאות מפחידות</li><li>בונים צ'אטבוט שעונה על שאלות בנושא שהכיתה בוחרת</li><li>בודקים, משפרים ומציגים לכיתה</li></ul>
+        <span class="age">מבוגרים וארגונים</span>
+        <div class="emoji" aria-hidden="true">🤖</div>
+        <h3>בונים צ'אטבוט וסוכן AI בלי קוד</h3>
+        <p class="sub">מרעיון לכלי עובד שעונה על שאלות ומבצע משימות.</p>
+        <ul><li>איך עובד מודל שפה (LLM), בלי נוסחאות מפחידות</li><li>בונים צ'אטבוט שמכיר את המידע של הארגון</li><li>אוטומציות פשוטות שמחברות בין כלים</li></ul>
         <div class="meta"><span>⏱ 2 מפגשים ומעלה</span><span>💻 נדרשים מחשבים</span></div>
       </article>
       <article class="card rv">
         <span class="age">כל הגילאים</span>
         <div class="emoji" aria-hidden="true">🛡️</div>
         <h3>גולשים חכם בעידן ה-AI</h3>
-        <p class="sub">חשיבה ביקורתית, בטיחות ואתיקה, מותאם לכל שכבה.</p>
+        <p class="sub">חשיבה ביקורתית, בטיחות ואתיקה, מותאם לכל קהל.</p>
         <ul><li>איך מזהים דיפפייק ומידע שגוי</li><li>מה לא כדאי לשתף עם צ'אטבוט, ולמה</li><li>הטיות באלגוריתמים ומה אפשר לעשות איתן</li></ul>
-        <div class="meta"><span>⏱ 45–90 דקות</span><span>🎤 מתאים גם להרצאה לשכבה</span></div>
+        <div class="meta"><span>⏱ 45–90 דקות</span><span>🎤 מתאים גם להרצאה</span></div>
       </article>
       <article class="card rv">
         <span class="age">צוותי הוראה</span>
@@ -441,16 +457,63 @@ details p{color:#4a5368}
   </div>
 </section>
 
+<section class="schools" id="schools">
+  <div class="wrap">
+    <div class="sec-top">
+      <span class="eyebrow rv"><i></i>גם לילדים ובני נוער</span>
+      <h2 class="sec-h rv" style="margin-top:16px">תוכניות לימוד AI לבתי ספר</h2>
+      <p class="sec-p rv">תוכניות מכיתה ד׳ ועד י״ב, שנבנות לפי שכבת הגיל ומשתלבות בתוכנית הלימודים. כל תוכנית היא סדרת מפגשים מעשית שמסתיימת בתוצר שהתלמידים מציגים.</p>
+    </div>
+    <div class="prog-grid">
+      <article class="prog rv">
+        <span class="age">כיתות ד׳–ו׳</span>
+        <h3>🤖 הכירו את ה-AI</h3>
+        <p class="sub">מסע ראשון לעולם הבינה המלאכותית, דרך משחק, ניסוי וגילוי.</p>
+        <ol>
+          <li><b>מפגש 1:</b> מה ההבדל בין מחשב רגיל למכונה שלומדת?</li>
+          <li><b>מפגש 2:</b> מאמנים יחד מודל שמזהה תמונות וקולות</li>
+          <li><b>מפגש 3:</b> משחק "אדם או מכונה?" ושימוש בטוח</li>
+          <li><b>מפגש 4:</b> פרויקט קבוצתי והצגה לכיתה</li>
+        </ol>
+      </article>
+      <article class="prog rv">
+        <span class="age">כיתות ז׳–ט׳</span>
+        <h3>🎨 יוצרים עם AI</h3>
+        <p class="sub">התלמידים הופכים מצרכנים ליוצרים: סיפורים, תמונות, מוזיקה ומצגות.</p>
+        <ol>
+          <li><b>מפגש 1:</b> איך AI יוצר טקסט ותמונות</li>
+          <li><b>מפגש 2:</b> הנדסת פרומפטים: לבקש נכון ולקבל תוצאה טובה</li>
+          <li><b>מפגש 3:</b> של מי היצירה? זכויות יוצרים, מקוריות ודיפפייק</li>
+          <li><b>מפגש 4:</b> פרויקט יצירה קבוצתי ותערוכה</li>
+        </ol>
+      </article>
+      <article class="prog rv">
+        <span class="age">כיתות ט׳–י״ב</span>
+        <h3>💬 בונים צ'אטבוט משלנו</h3>
+        <p class="sub">מאחורי הקלעים של מודלי שפה, ובניית בוט אמיתי בכיתה.</p>
+        <ol>
+          <li><b>מפגש 1:</b> איך עובד מודל שפה גדול (LLM)</li>
+          <li><b>מפגש 2:</b> מתכננים בוט לנושא שהכיתה בוחרת</li>
+          <li><b>מפגש 3:</b> בונים, בודקים ומשפרים</li>
+          <li><b>מפגש 4:</b> אתיקה, הטיות והצגת הבוטים</li>
+        </ol>
+      </article>
+    </div>
+    <p class="note rv">מתאים לסדרת מפגשים, ליום שיא או לתוכנית שנתית. אנחנו בתהליך הצטרפות למערכת גפן של משרד החינוך.</p>
+    <div class="center rv"><a class="btn grad" href="#contact">לתיאום תוכנית לבית הספר <span class="ar" aria-hidden="true">←</span></a></div>
+  </div>
+</section>
+
 <section class="formats" id="formats">
   <div class="wrap">
     <div class="sec-top">
-      <h2 class="sec-h rv">בוחרים את המסלול שמתאים לבית הספר</h2>
-      <p class="sec-p rv">מחוויה חד-פעמית ועד תוכנית שנתית שמלווה את התלמידים לאורך כל השנה.</p>
+      <h2 class="sec-h rv">בוחרים את המסלול שמתאים לכם</h2>
+      <p class="sec-p rv">מחוויה חד-פעמית ועד תוכנית מלאה שמלווה את הארגון או את בית הספר לאורך זמן.</p>
     </div>
     <div class="fmt-grid">
-      <div class="fmt rv"><div class="num grad-t">01</div><h3>סדנה חד-פעמית</h3><p>מפגש של 90 דקות שמדליק את הסקרנות. מתאים ליום שיא, לשבוע מדע או לפתיחת שנה.</p><span class="tagline">הדרך הכי מהירה להתחיל</span></div>
-      <div class="fmt rv"><div class="num grad-t">02</div><h3>סדרת מפגשים</h3><p>4 עד 8 מפגשים שבונים ידע לעומק ומסתיימים בפרויקט שהתלמידים מציגים בגאווה.</p><span class="tagline">למידה עמוקה עם תוצר</span></div>
-      <div class="fmt rv"><div class="num grad-t">03</div><h3>יום שיא / האקתון AI</h3><p>יום שלם של אתגרים בקבוצות, שבו התלמידים פותרים בעיה אמיתית בעזרת AI.</p><span class="tagline">חוויה שזוכרים</span></div>
+      <div class="fmt rv"><div class="num grad-t">01</div><h3>סדנה חד-פעמית</h3><p>מפגש של 90 דקות שמדליק את הסקרנות. מתאים ליום כיף בארגון, ליום שיא או לכנס.</p><span class="tagline">הדרך הכי מהירה להתחיל</span></div>
+      <div class="fmt rv"><div class="num grad-t">02</div><h3>סדרת מפגשים</h3><p>4 עד 8 מפגשים שבונים ידע לעומק ומסתיימים בפרויקט אמיתי שהמשתתפים מציגים.</p><span class="tagline">למידה עמוקה עם תוצר</span></div>
+      <div class="fmt rv"><div class="num grad-t">03</div><h3>יום שיא / האקתון AI</h3><p>יום שלם של אתגרים בקבוצות, שבו המשתתפים פותרים בעיה אמיתית בעזרת AI.</p><span class="tagline">חוויה שזוכרים</span></div>
     </div>
   </div>
 </section>
@@ -459,13 +522,13 @@ details p{color:#4a5368}
   <div class="wrap">
     <div class="sec-top">
       <h2 class="sec-h rv">איך זה עובד?</h2>
-      <p class="sec-p rv">תהליך פשוט וקצר, בלי כאב ראש לצוות בית הספר.</p>
+      <p class="sec-p rv">תהליך פשוט וקצר, בלי כאב ראש.</p>
     </div>
     <div class="steps">
-      <div class="step rv"><div class="n">01</div><h3>שיחת תיאום</h3><p>מבינים מה בית הספר צריך: שכבות גיל, מספר כיתות, מטרות וציוד קיים.</p></div>
-      <div class="step rv"><div class="n">02</div><h3>התאמת התוכן</h3><p>בונים תוכנית מותאמת לגיל ולתוכנית הלימודים, ושולחים אותה לאישור מראש.</p></div>
-      <div class="step rv"><div class="n">03</div><h3>הסדנה בכיתה</h3><p>מנחה מקצועי מגיע עם כל מה שצריך ומעביר חוויה מעשית ומרתקת.</p></div>
-      <div class="step rv"><div class="n">04</div><h3>משוב והמשך</h3><p>חומרי המשך לתלמידים ולמורים, ושיחת משוב לשיפור המפגשים הבאים.</p></div>
+      <div class="step rv"><div class="n">01</div><h3>שיחת תיאום</h3><p>מבינים מה אתם צריכים: קהל, מספר משתתפים, מטרות וציוד קיים.</p></div>
+      <div class="step rv"><div class="n">02</div><h3>התאמת התוכן</h3><p>בונים תוכנית מותאמת לקהל ולמטרות, ושולחים אותה לאישור מראש.</p></div>
+      <div class="step rv"><div class="n">03</div><h3>הסדנה בפועל</h3><p>מנחה מקצועי מגיע עם כל מה שצריך ומעביר חוויה מעשית ומרתקת.</p></div>
+      <div class="step rv"><div class="n">04</div><h3>משוב והמשך</h3><p>חומרי המשך למשתתפים, ושיחת משוב לשיפור המפגשים הבאים.</p></div>
     </div>
     <div class="center rv"><a class="btn grad" href="#contact">בואו נתאם שיחה <span class="ar" aria-hidden="true">←</span></a></div>
   </div>
@@ -479,7 +542,7 @@ details p{color:#4a5368}
     </figure>
     <div>
       <h2 class="sec-h rv">נעים להכיר, עידן</h2>
-      <p class="sec-p rv">אני עידן גל, מדען נתונים עם תואר ראשון ותואר שני בהנדסת מערכות מידע מאוניברסיטת בן-גוריון, עם התמחות בבינה מלאכותית. אני בונה מערכות AI ביום-יום, ואוהב לא פחות להסביר אותן. ב-AthenaAI אני מביא את הידע הזה לכיתה, בשפה שילדים ובני נוער מתחברים אליה.</p>
+      <p class="sec-p rv">אני עידן גל, מדען נתונים עם תואר ראשון ותואר שני בהנדסת מערכות מידע מאוניברסיטת בן-גוריון, עם התמחות בבינה מלאכותית. אני בונה מערכות AI ביום-יום, ואוהב לא פחות להסביר אותן. ב-AthenaAI אני מביא את הידע הזה לסדנאות מעשיות, בשפה פשוטה וברורה לכל קהל: ממבוגרים וצוותים בארגונים ועד ילדים ובני נוער.</p>
       <p class="sec-p rv">לצידי צוות מנחים של סטודנטים ובוגרים מבן-גוריון בתחומי ה-AI והמחשוב, שעוברים הכשרה ייעודית ומעבירים את התוכן ברמה אחידה וגבוהה.</p>
       <div class="creds">
         <div class="cred rv"><span class="ic">🎓</span><div><b>M.Sc בהנדסת מערכות מידע</b><span>התמחות בבינה מלאכותית, אוניברסיטת בן-גוריון</span></div></div>
@@ -495,12 +558,12 @@ details p{color:#4a5368}
   <div class="wrap">
     <h2 class="rv">כל מה שכדאי לדעת<br><span class="cy-t">לפני שמתחילים.</span></h2>
     <div>
-      <details class="rv"><summary>לאילו גילאים הסדנאות מתאימות?</summary><p>מכיתה ד׳ ועד י״ב, וגם לצוותי הוראה ולהורים. כל סדנה נבנית מחדש לפי שכבת הגיל, כך שתלמידי כיתה ה׳ ותלמידי י״א יקבלו חוויה שונה לגמרי ברמת התוכן ובסוג המשימות.</p></details>
-      <details class="rv"><summary>אפשר להזמין דרך מערכת גפן?</summary><p>אנחנו בתהליך הצטרפות למערכת גפן של משרד החינוך. השאירו פרטים ונעדכן אתכם ברגע שהתוכנית זמינה לרכישה, ובינתיים נשמח לתאם סדנה גם בדרכים אחרות.</p></details>
-      <details class="rv"><summary>צריך מחשבים או ציוד מיוחד?</summary><p>לא בהכרח. לחלק מהסדנאות יש גרסה שעובדת עם מקרן בלבד, ולחלקן כדאי מחשבים או טאבלטים לתלמידים. בשיחת התיאום נתאים את הסדנה לציוד שיש בבית הספר.</p></details>
-      <details class="rv"><summary>מה לגבי פרטיות ובטיחות התלמידים?</summary><p>זה עיקרון מרכזי אצלנו. תלמידים לא נדרשים לפתוח חשבונות אישיים או למסור מידע אישי, ואנחנו עובדים עם כלים מתאימים לגיל. נושא השימוש הבטוח והאחראי ב-AI הוא חלק מכל סדנה.</p></details>
-      <details class="rv"><summary>כמה תלמידים יכולים להשתתף?</summary><p>סדנה מעשית מתאימה לכיתה אחת (עד כ-35 תלמידים). להרצאה לשכבה שלמה או לערב הורים אין מגבלה מעשית. אפשר גם לתאם כמה כיתות ברצף באותו יום.</p></details>
-      <details class="rv"><summary>איך מקבלים הצעת מחיר?</summary><p>ממלאים את הטופס בתחתית העמוד או שולחים הודעת וואטסאפ. נחזור אליכם תוך יום עסקים עם הצעה מותאמת למספר הכיתות, למסלול ולמיקום.</p></details>
+      <details class="rv"><summary>למי הסדנאות מתאימות?</summary><p>למבוגרים, לצוותים ולארגונים, לצוותי הוראה ולהורים, וגם לתלמידים מכיתה ד׳ ועד י״ב. כל סדנה נבנית לפי הקהל ורמת הידע, כך שצוות בהייטק ותלמידי כיתה ה׳ יקבלו חוויה שונה לגמרי.</p></details>
+      <details class="rv"><summary>בתי ספר יכולים להזמין דרך מערכת גפן?</summary><p>אנחנו בתהליך הצטרפות למערכת גפן של משרד החינוך. השאירו פרטים ונעדכן אתכם ברגע שהתוכנית זמינה לרכישה, ובינתיים נשמח לתאם סדנה גם בדרכים אחרות.</p></details>
+      <details class="rv"><summary>צריך מחשבים או ציוד מיוחד?</summary><p>לא בהכרח. לחלק מהסדנאות יש גרסה שעובדת עם מקרן בלבד, ולחלקן כדאי מחשבים או טאבלטים לתלמידים. בשיחת התיאום נתאים את הסדנה לציוד שיש אצלכם.</p></details>
+      <details class="rv"><summary>מה לגבי פרטיות ואבטחת מידע?</summary><p>זה עיקרון מרכזי אצלנו. בסדנאות לארגונים נלמד מה מותר ומה אסור להעלות לכלי AI. בבתי ספר, תלמידים לא נדרשים לפתוח חשבונות אישיים או למסור מידע אישי, ואנחנו עובדים עם כלים מתאימים לגיל. נושא השימוש הבטוח והאחראי ב-AI הוא חלק מכל סדנה.</p></details>
+      <details class="rv"><summary>כמה אנשים יכולים להשתתף?</summary><p>סדנה מעשית מתאימה לקבוצה של עד כ-35 משתתפים. להרצאה לקהל גדול אין מגבלה מעשית. אפשר גם לתאם כמה קבוצות ברצף באותו יום.</p></details>
+      <details class="rv"><summary>איך מקבלים הצעת מחיר?</summary><p>ממלאים את הטופס בתחתית העמוד או שולחים הודעת וואטסאפ. נחזור אליכם תוך יום עסקים עם הצעה מותאמת למספר המשתתפים, למסלול ולמיקום.</p></details>
     </div>
   </div>
 </section>
@@ -508,8 +571,8 @@ details p{color:#4a5368}
 <section class="contact" id="contact">
   <div class="wrap">
     <div>
-      <h2 class="rv">בואו נביא את ה-AI<br><span class="grad-t">לכיתה שלכם.</span></h2>
-      <p class="sec-p rv">השאירו פרטים ונחזור אליכם עם הצעה מותאמת לבית הספר. שיחת התיאום ללא עלות וללא התחייבות.</p>
+      <h2 class="rv">בואו נביא את ה-AI<br><span class="grad-t">אליכם.</span></h2>
+      <p class="sec-p rv">השאירו פרטים ונחזור אליכם עם הצעה מותאמת. שיחת התיאום ללא עלות וללא התחייבות.</p>
       <div class="reach rv">
         <a href="tel:+972524268076"><span class="ic" aria-hidden="true">☎</span><span dir="ltr">052-426-8076</span></a>
         <a href="https://wa.me/972524268076?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20%D7%A1%D7%93%D7%A0%D7%90%D7%95%D7%AA%20%D7%94-AI%20%D7%9C%D7%91%D7%AA%D7%99%20%D7%A1%D7%A4%D7%A8" target="_blank" rel="noopener"><span class="ic" aria-hidden="true">💬</span>וואטסאפ</a>
@@ -521,16 +584,19 @@ details p{color:#4a5368}
       <h3>מלאו פרטים ונחזור אליכם בהקדם</h3>
       <div class="row">
         <label class="f"><span>שם מלא</span><input type="text" name="name" autocomplete="name" placeholder="השם שלך"></label>
-        <label class="f"><span>תפקיד</span><input type="text" name="role" placeholder="מנהל/ת, רכז/ת, מורה..."></label>
+        <label class="f"><span>תפקיד</span><input type="text" name="role" placeholder="מנהל/ת, רכז/ת, מנהל/ת HR..."></label>
       </div>
-      <label class="f"><span>בית הספר / המוסד</span><input type="text" name="business" autocomplete="organization" placeholder="שם בית הספר ויישוב"></label>
+      <label class="f"><span>ארגון / בית ספר (לא חובה)</span><input type="text" name="business" autocomplete="organization" placeholder="שם הארגון או בית הספר"></label>
       <div class="row">
         <label class="f"><span>טלפון</span><input type="tel" name="phone" autocomplete="tel" dir="ltr" placeholder="050-0000000"></label>
-        <label class="f"><span>דוא״ל</span><input type="email" name="email" autocomplete="email" dir="ltr" placeholder="name@school.org.il"></label>
+        <label class="f"><span>דוא״ל</span><input type="email" name="email" autocomplete="email" dir="ltr" placeholder="name@example.com"></label>
       </div>
       <label class="f"><span>מה מעניין אתכם?</span>
         <select name="pkg">
           <option value="">בחרו אפשרות</option>
+          <option>סדנה למבוגרים / לצוות בארגון</option>
+          <option>הנדסת פרומפטים</option>
+          <option>בניית צ'אטבוט וסוכן AI</option>
           <option>סדנה ליסודי (ד׳–ו׳)</option>
           <option>סדנה לחטיבת ביניים</option>
           <option>סדנה לתיכון</option>
@@ -540,9 +606,9 @@ details p{color:#4a5368}
           <option>עדיין לא בטוח/ה, אשמח לייעוץ</option>
         </select>
       </label>
-      <label class="f"><span>הערות (לא חובה)</span><textarea name="notes" placeholder="מספר כיתות, תאריכים אפשריים, ציוד קיים..."></textarea></label>
+      <label class="f"><span>הערות (לא חובה)</span><textarea name="notes" placeholder="מספר משתתפים, תאריכים אפשריים, ציוד קיים..."></textarea></label>
       <label class="honey" aria-hidden="true">לא למילוי<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label>
-      <button type="submit" class="btn grad full" id="send">שלחו לי הצעה לבית הספר <span class="ar" aria-hidden="true">←</span></button>
+      <button type="submit" class="btn grad full" id="send">שלחו לי הצעה מותאמת <span class="ar" aria-hidden="true">←</span></button>
       <p class="status" id="status" role="status" aria-live="polite"></p>
     </form>
   </div>
@@ -552,7 +618,7 @@ details p{color:#4a5368}
 
 <footer class="ftr">
   <div class="wrap">
-    <span>© <span id="yr">2026</span> AthenaAI Technologies · סדנאות בינה מלאכותית לבתי ספר</span>
+    <span>© <span id="yr">2026</span> AthenaAI Technologies · סדנאות והרצאות בינה מלאכותית</span>
     <a href="https://athenaai-technologies.com/" target="_blank" rel="noopener">דפי נחיתה עם AI לעסקים ←</a>
   </div>
 </footer>
@@ -590,7 +656,7 @@ document.getElementById("form").addEventListener("submit", function(e){
     .then(function(r){ return r.json(); })
     .then(function(d){
       if(!d || d.ok !== true) throw new Error("rejected");
-      f.innerHTML = '<div class="done" role="status"><svg aria-hidden="true" width="56" height="56" viewBox="0 0 24 24" fill="none" style="margin-inline:auto"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/><path d="M7.5 12.5l3 3 6-6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>תודה! הפרטים התקבלו.</h3><p>נחזור אליכם תוך יום עסקים עם הצעה מותאמת לבית הספר.</p></div>';
+      f.innerHTML = '<div class="done" role="status"><svg aria-hidden="true" width="56" height="56" viewBox="0 0 24 24" fill="none" style="margin-inline:auto"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/><path d="M7.5 12.5l3 3 6-6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>תודה! הפרטים התקבלו.</h3><p>נחזור אליכם תוך יום עסקים עם הצעה מותאמת.</p></div>';
     })
     .catch(function(){ btn.disabled = false; setStatus("משהו השתבש בשליחה. אפשר לנסות שוב או לכתוב לנו בוואטסאפ.", true); });
 });
